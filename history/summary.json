@@ -5,12 +5,12 @@
     "icon": "https://icons.duckduckgo.com/ip3/nerdbot.xyz.ico",
     "slug": "nerd-bot",
     "status": "down",
-    "uptime": "77.49%",
+    "uptime": "77.48%",
     "uptimeDay": "61.04%",
     "uptimeWeek": "8.72%",
     "uptimeMonth": "3.39%",
-    "uptimeYear": "76.90%",
-    "time": 161,
+    "uptimeYear": "76.84%",
+    "time": 160,
     "timeDay": 483,
     "timeWeek": 483,
     "timeMonth": 483,
@@ -121,7 +121,7 @@
       "2026-09-28": 1440,
       "2026-09-27": 1440,
       "2026-09-26": 1387,
-      "2026-12-11": 0
+      "2026-12-11": 302
     }
   },
   {
@@ -130,12 +130,12 @@
     "icon": "https://icons.duckduckgo.com/ip3/nerd-info-bot.nerdbot.xyz.ico",
     "slug": "nerd-info-bot",
     "status": "down",
-    "uptime": "50.36%",
+    "uptime": "50.35%",
     "uptimeDay": "61.04%",
     "uptimeWeek": "8.72%",
     "uptimeMonth": "3.39%",
     "uptimeYear": "0.17%",
-    "time": 355,
+    "time": 371,
     "timeDay": 441,
     "timeWeek": 441,
     "timeMonth": 441,
@@ -505,7 +505,7 @@
       "2025-12-14": 1440,
       "2025-12-13": 1440,
       "2025-12-12": 1440,
-      "2026-12-11": 0
+      "2026-12-11": 302
     }
   }
 ]
